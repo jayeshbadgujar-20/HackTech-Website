@@ -166,7 +166,7 @@ export function EnquiryForm({
     }
   };
 
-  const whatsappSummary = `Hello HachTech, my name is ${name || "[Your Name]"}. I'm enquiring about ${subjectContext ||
+  const whatsappSummary = `Hello HackTech, my name is ${name || "[Your Name]"}. I'm enquiring about ${subjectContext ||
     services.find((s) => s.slug === service)?.name ||
     "your services"
     }. ${message || ""}`;

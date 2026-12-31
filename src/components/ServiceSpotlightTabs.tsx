@@ -39,7 +39,7 @@ export function ServiceSpotlightTabs() {
       {/* Tab pills */}
       <div
         role="tablist"
-        aria-label="HachTech Services"
+        aria-label="HackTech Services"
         className="flex flex-wrap items-center justify-center gap-2.5"
       >
         {services.map((service) => {

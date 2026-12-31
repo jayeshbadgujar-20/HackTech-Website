@@ -91,7 +91,7 @@ export function Header() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between gap-4">
           <Link
             href="/"
-            aria-label="HachTech Home"
+            aria-label="HackTech Home"
             className="inline-flex items-center min-h-[44px] focus-visible:outline-accent"
           >
             <BrandLogo />

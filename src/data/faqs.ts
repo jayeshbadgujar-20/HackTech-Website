@@ -13,12 +13,12 @@ export interface FaqItem {
 
 export const generalFaqs: FaqItem[] = [
   {
-    question: "How does working with a multi-service agency like HachTech help?",
+    question: "How does working with a multi-service agency like HackTech help?",
     answer:
       "You get one consistent standard of professionalism across IT & Services, GoMap real estate advisory, and GoCars pre-owned vehicles — with a single contact point for enquiries and follow-through.",
   },
   {
-    question: "Will HachTech add more services in the future?",
+    question: "Will HackTech add more services in the future?",
     answer:
       "Yes. This website is engineered so new divisions can be added quickly from a single data file, automatically updating the navigation, services grid, enquiry options, and dedicated route.",
   },

@@ -8,7 +8,7 @@ import { EnquiryForm } from "@/components/EnquiryForm";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Reach HachTech by enquiry form, phone, WhatsApp, or email for IT engineering, GoMap real estate, and GoCars pre-owned vehicles.",
+    "Reach HackTech by enquiry form, phone, WhatsApp, or email for IT engineering, GoMap real estate, and GoCars pre-owned vehicles.",
 };
 
 export default function ContactPage() {
@@ -32,7 +32,7 @@ export default function ContactPage() {
           />
           <div className="max-w-3xl space-y-4">
             <p className="text-[11px] uppercase tracking-[0.22em] text-accent font-medium">
-              Contact HachTech
+              Contact HackTech
             </p>
             <h1 className="font-serif text-5xl sm:text-6xl text-fg leading-tight">
               Begin a quiet, direct conversation.
@@ -152,7 +152,7 @@ export default function ContactPage() {
                 </h2>
                 <p className="text-sm text-fg-muted">
                   Share a few details and we&apos;ll route your request to the right
-                  HachTech division.
+                  HackTech division.
                 </p>
               </div>
               <EnquiryForm submitLabel="Send Enquiry" />
@@ -178,7 +178,7 @@ export default function ContactPage() {
           </div>
           <div className="aspect-[16/9] sm:aspect-[21/9] w-full rounded-lg overflow-hidden border border-border bg-surface-muted">
             <iframe
-              title="HachTech Office Map"
+              title="HackTech Office Map"
               src={siteConfig.contact.mapEmbedUrl}
               className="w-full h-full border-0"
               loading="lazy"

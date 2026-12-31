@@ -48,8 +48,8 @@ export function FloatingActions() {
       <MagneticButton strength={0.22} className="pointer-events-auto">
         <a
           href={siteConfig.contact.phoneHref}
-          aria-label="Call HachTech"
-          title="Call HachTech"
+          aria-label="Call HackTech"
+          title="Call HackTech"
           className="glass-pill inline-flex items-center justify-center w-12 h-12 rounded-full text-fg hover:border-accent hover:text-accent transition-all duration-300 shadow-[var(--shadow-elevated)]"
         >
           <Phone className="w-5 h-5" strokeWidth={1.7} />

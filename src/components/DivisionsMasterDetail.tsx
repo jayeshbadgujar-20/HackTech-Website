@@ -63,7 +63,7 @@ export function DivisionsMasterDetail() {
       {/* Left Master List */}
       <div
         role="tablist"
-        aria-label="HachTech Divisions"
+        aria-label="HackTech Divisions"
         className="lg:col-span-5 flex flex-col gap-3"
       >
         {services.map((service, idx) => {

@@ -21,7 +21,7 @@ export const testimonials: TestimonialItem[] = [
     id: "placeholder-it",
     isPlaceholder: true,
     quote:
-      "[Verified client testimonial placeholder — Share how HachTech IT delivered your website, mobile app, or custom software project on time and with refined design.]",
+      "[Verified client testimonial placeholder — Share how HackTech IT delivered your website, mobile app, or custom software project on time and with refined design.]",
     author: "[Client Name]",
     role: "[Role, Company]",
     service: "IT & Software",
@@ -48,7 +48,7 @@ export const testimonials: TestimonialItem[] = [
     id: "placeholder-recruitment",
     isPlaceholder: true,
     quote:
-      "[Verified client testimonial placeholder — Share how HachTech Skilled Labour Recruitment delivered dependable, job-ready manpower for your project.]",
+      "[Verified client testimonial placeholder — Share how HackTech Skilled Labour Recruitment delivered dependable, job-ready manpower for your project.]",
     author: "[Client Name]",
     role: "[Project Manager / Business Owner]",
     service: "Skilled Labour Recruitment",

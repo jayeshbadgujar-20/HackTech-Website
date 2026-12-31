@@ -8,7 +8,7 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Discover HachTech's story, mission, vision, values, and leadership across IT engineering, GoMap real estate, and GoCars pre-owned automobiles.",
+    "Discover HackTech's story, mission, vision, values, and leadership across IT engineering, GoMap real estate, and GoCars pre-owned automobiles.",
 };
 
 const values = [
@@ -64,7 +64,7 @@ export default function AboutPage() {
               {siteConfig.tagline}
             </h1>
             <p className="text-base sm:text-lg text-fg-muted leading-relaxed">
-              HachTech was created with a simple conviction: discerning clients
+              HackTech was created with a simple conviction: discerning clients
               shouldn&apos;t have to lower their standards when moving between
               technology partners, property advisors, and pre-owned automotive
               dealers.
@@ -79,7 +79,7 @@ export default function AboutPage() {
           <div className="lg:col-span-6 relative aspect-[4/3] rounded-lg overflow-hidden border border-border bg-surface-muted">
             <img
               src="/images/about-studio.jpg"
-              alt="Minimalist HachTech executive advisory suite with walnut table and soft daylight"
+              alt="Minimalist HackTech executive advisory suite with walnut table and soft daylight"
               className="w-full h-full object-cover"
             />
           </div>
@@ -95,7 +95,7 @@ export default function AboutPage() {
               <strong className="text-fg font-medium">GoMap Real Estate</strong>,{" "}
               <strong className="text-fg font-medium">GoCars</strong>, and{" "}
               <strong className="text-fg font-medium">Skilled Labour Recruitment</strong> under
-              a single brand architecture, HachTech removes unnecessary friction
+              a single brand architecture, HackTech removes unnecessary friction
               while preserving deep specialist focus inside each division.
             </p>
             <p className="text-sm sm:text-base text-fg-muted leading-relaxed">
@@ -143,7 +143,7 @@ export default function AboutPage() {
             </h2>
             <p className="text-sm sm:text-base text-fg-muted leading-relaxed">
               To earn long-term client trust across diverse industries by
-              holding every present and future HachTech division to the same
+              holding every present and future HackTech division to the same
               uncompromising standard of service.
             </p>
           </div>

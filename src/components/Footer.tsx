@@ -19,7 +19,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
           {/* Logo & intro */}
           <div className="lg:col-span-4 space-y-5">
-            <Link href="/" className="inline-block opacity-75 hover:opacity-100 transition-opacity duration-700" aria-label="HachTech Home">
+            <Link href="/" className="inline-block opacity-75 hover:opacity-100 transition-opacity duration-700" aria-label="HackTech Home">
               <BrandLogo showTagline />
             </Link>
             <p className="text-sm leading-relaxed text-fg-muted dark:text-[#B4BCC8] max-w-sm">
@@ -30,7 +30,7 @@ export function Footer() {
                 href={siteConfig.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="HachTech on Instagram"
+                aria-label="HackTech on Instagram"
                 className="social-halo inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-full bg-white/5 border border-border text-fg-muted hover:bg-[#E4405F] hover:border-[#E4405F] hover:text-white hover:-translate-y-1 hover:shadow-[0_10px_24px_-8px_rgba(228,64,95,0.5)] transition-all duration-[5500ms] ease-out"
               >
                 <FaInstagram className="w-[18px] h-[18px]" />
@@ -39,7 +39,7 @@ export function Footer() {
                 href={siteConfig.social.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="HachTech on LinkedIn"
+                aria-label="HackTech on LinkedIn"
                 className="social-halo inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-full bg-white/5 border border-border text-fg-muted hover:bg-[#0A66C2] hover:border-[#0A66C2] hover:text-white hover:-translate-y-1 hover:shadow-[0_10px_24px_-8px_rgba(10,102,194,0.5)] transition-all duration-[5500ms] ease-out"
               >
                 <FaLinkedinIn className="w-[17px] h-[17px]" />
@@ -48,7 +48,7 @@ export function Footer() {
                 href={siteConfig.social.x}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="HachTech on X"
+                aria-label="HackTech on X"
                 className="social-halo inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-full bg-white/5 border border-border text-fg-muted hover:bg-white hover:border-white hover:text-black hover:-translate-y-1 hover:shadow-[0_10px_24px_-8px_rgba(230,244,245,0.32)] transition-all duration-[5500ms] ease-out"
               >
                 <FaXTwitter className="w-[16px] h-[16px]" />
@@ -57,7 +57,7 @@ export function Footer() {
                 href={siteConfig.social.youtube}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="HachTech on YouTube"
+                aria-label="HackTech on YouTube"
                 className="social-halo inline-flex items-center justify-center min-w-[44px] min-h-[44px] rounded-full bg-white/5 border border-border text-fg-muted hover:bg-[#FF0000] hover:border-[#FF0000] hover:text-white hover:-translate-y-1 hover:shadow-[0_10px_24px_-8px_rgba(255,0,0,0.5)] transition-all duration-[5500ms] ease-out"
               >
                 <FaYoutube className="w-[18px] h-[18px]" />

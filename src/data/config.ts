@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * HACHTECH SITE CONFIGURATION
+ * HACKTECH SITE CONFIGURATION
  * ============================================================================
  * Edit this single file to update your contact details, social links,
  * business hours, SEO base URL, and form submission provider/key.
@@ -52,23 +52,23 @@ export interface SiteConfig {
   analytics: {
     gaMeasurementId: string;
   };
-  /** Optional path to a company profile PDF in /public (e.g. "/hachtech-profile.pdf"). Leave blank to hide button. */
+  /** Optional path to a company profile PDF in /public (e.g. "/hacktech-profile.pdf"). Leave blank to hide button. */
   brochurePath: string;
 }
 
 export const siteConfig: SiteConfig = {
-  name: "HachTech",
+  name: "HackTech",
   tagline: "One Agency. Multiple Solutions.",
   shortDescription:
-    "HachTech is a multi-service agency bringing together bespoke IT engineering, curated real estate advisory through GoMap, and verified pre-owned automobiles through GoCars.",
-  siteUrl: "https://hachtech.example.com", // TODO: Replace with your live domain before deploying
+    "HackTech is a multi-service agency bringing together bespoke IT engineering, curated real estate advisory through GoMap, and verified pre-owned automobiles through GoCars.",
+  siteUrl: "https://hacktech.example.com", // TODO: Replace with your live domain before deploying
   contact: {
     phoneDisplay: "+91 86985 61444",
     phoneHref: "tel:+918698561444",
     whatsappNumber: "918698561444",
     whatsappDefaultMessage:
-      "Hello HachTech, I would like to enquire about your services.",
-    email: "hello@hachtech.example.com", // TODO: Replace with your real email address
+      "Hello HackTech, I would like to enquire about your services.",
+    email: "hello@hacktech.example.com", // TODO: Replace with your real email address
     addressLine1: "Nashik",
     addressLine2: "Maharashtra",
     cityStatePin: "Nashik, Maharashtra, India",
@@ -91,12 +91,12 @@ export const siteConfig: SiteConfig = {
     provider: "web3forms",
     web3formsAccessKey: "YOUR_WEB3FORMS_ACCESS_KEY", // TODO: Replace with your Web3Forms key
     formspreeFormId: "YOUR_FORMSPREE_FORM_ID", // TODO: Only needed if provider is "formspree"
-    subjectPrefix: "HachTech Enquiry",
+    subjectPrefix: "HackTech Enquiry",
   },
   analytics: {
     gaMeasurementId: "", // TODO: Paste your GA4 Measurement ID (e.g. "G-XXXXXXXXXX") when ready
   },
-  brochurePath: "", // TODO: Drop hachtech-profile.pdf into /public and set "/hachtech-profile.pdf"
+  brochurePath: "", // TODO: Drop hacktech-profile.pdf into /public and set "/hacktech-profile.pdf"
 };
 
 /** Helper to construct a WhatsApp URL with a prefilled message */

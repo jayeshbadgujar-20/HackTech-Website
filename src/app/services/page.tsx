@@ -7,7 +7,7 @@ import { EnquiryForm } from "@/components/EnquiryForm";
 export const metadata: Metadata = {
   title: "Services — IT, GoMap Real Estate & GoCars",
   description:
-    "Explore all HachTech divisions: bespoke IT engineering, GoMap real estate buy/sell/rent advisory, and GoCars verified pre-owned vehicles.",
+    "Explore all HackTech divisions: bespoke IT engineering, GoMap real estate buy/sell/rent advisory, and GoCars verified pre-owned vehicles.",
 };
 
 export default function ServicesPage() {

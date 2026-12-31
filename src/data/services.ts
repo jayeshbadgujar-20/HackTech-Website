@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * HACHTECH SERVICES DATA
+ * HACKTECH SERVICES DATA
  * ============================================================================
  * Single source of truth for all agency services.
  *
@@ -75,17 +75,17 @@ export const services: ServiceItem[] = [
     heroSubtitle:
       "From refined brand and plotting layout websites to mobile apps and tailored enterprise software, we craft technology with quiet precision.",
     overview: [
-      "HachTech IT & Software partners with ambitious founders, real estate developers, layout owners, and established enterprises to design and engineer digital products that feel effortless to use and resilient under scale.",
+      "HackTech IT & Software partners with ambitious founders, real estate developers, layout owners, and established enterprises to design and engineer digital products that feel effortless to use and resilient under scale.",
       "Every engagement combines editorial design sensibility with modern engineering discipline — including dedicated project websites for GoMap plotting layouts, fast performance, accessible interfaces, and long-term maintainability without unnecessary complexity.",
     ],
     image: "/images/service-it.jpg",
-    imageAlt: "Minimalist HachTech IT studio workspace with dark laptop and sapphire ambient light",
+    imageAlt: "Minimalist HackTech IT studio workspace with dark laptop and sapphire ambient light",
     accentLight: "#1D4ED8",
     accentDark: "#60A5FA",
     accentKey: "it",
-    seoTitle: "IT & Software — Websites, Layout Sites, Mobile Apps & Custom Software | HachTech",
+    seoTitle: "IT & Software — Websites, Layout Sites, Mobile Apps & Custom Software | HackTech",
     seoDescription:
-      "Explore HachTech IT & Software services: bespoke business websites, real estate & layout websites, iOS & Android mobile apps, and custom software.",
+      "Explore HackTech IT & Software services: bespoke business websites, real estate & layout websites, iOS & Android mobile apps, and custom software.",
     ctaLabel: "Explore IT & Software",
     features: [
       {
@@ -175,16 +175,16 @@ export const services: ServiceItem[] = [
       "Residential and commercial property advisory paired with focused digital marketing campaigns that help selling layouts reach genuine buyers.",
     overview: [
       "GoMap is built to simplify property discovery, real estate advisory, and layout promotion. Whether clients are exploring residential plots, commercial spaces, or marketing a new layout for sale, we bring clarity, structure, and personal guidance to every conversation.",
-      "GoMap is powered by our in-house Android app (GoMap Messenger) — where users post properties and chat or call owners directly — along with our official promotional website at gomap.in, both built by HachTech IT & Software.",
+      "GoMap is powered by our in-house Android app (GoMap Messenger) — where users post properties and chat or call owners directly — along with our official promotional website at gomap.in, both built by HackTech IT & Software.",
     ],
     image: "/images/service-gomap.jpg",
     imageAlt: "Contemporary luxury minimalist villa at twilight with warm interior lighting and emerald courtyard",
     accentLight: "#15803D",
     accentDark: "#4ADE80",
     accentKey: "gomap",
-    seoTitle: "GoMap Real Estate — Property Advisory & Layout Digital Marketing | HachTech",
+    seoTitle: "GoMap Real Estate — Property Advisory & Layout Digital Marketing | HackTech",
     seoDescription:
-      "Discover GoMap by HachTech: residential and commercial property advisory plus targeted digital marketing for layouts and real estate sales.",
+      "Discover GoMap by HackTech: residential and commercial property advisory plus targeted digital marketing for layouts and real estate sales.",
     ctaLabel: "Explore GoMap",
     features: [
       {
@@ -276,9 +276,9 @@ export const services: ServiceItem[] = [
     accentLight: "#8B5E34",
     accentDark: "#D4A373",
     accentKey: "gocars",
-    seoTitle: "GoCars — Buy & Sell Verified Used Cars | HachTech",
+    seoTitle: "GoCars — Buy & Sell Verified Used Cars | HackTech",
     seoDescription:
-      "Explore inspected pre-owned cars with transparent mileage, ownership history, and condition reports at GoCars by HachTech.",
+      "Explore inspected pre-owned cars with transparent mileage, ownership history, and condition reports at GoCars by HackTech.",
     ctaLabel: "Explore GoCars",
     features: [
       {
@@ -357,17 +357,17 @@ export const services: ServiceItem[] = [
     heroSubtitle:
       "We connect contractors, factories, real estate sites, and growing businesses with verified, job-ready skilled workers and technicians.",
     overview: [
-      "Finding dependable skilled manpower is often the biggest bottleneck for construction, infrastructure, manufacturing, and service businesses. HachTech Skilled Labour Recruitment streamlines sourcing so your projects stay on schedule.",
+      "Finding dependable skilled manpower is often the biggest bottleneck for construction, infrastructure, manufacturing, and service businesses. HackTech Skilled Labour Recruitment streamlines sourcing so your projects stay on schedule.",
       "From trade screening and requirement matching to onboarding coordination, we focus on reliable, work-ready staffing solutions across short-term contracts and ongoing operational roles.",
     ],
     image: "/images/about-studio.jpg",
-    imageAlt: "HachTech advisory office representing skilled labour recruitment services",
+    imageAlt: "HackTech advisory office representing skilled labour recruitment services",
     accentLight: "#7C3AED",
     accentDark: "#A78BFA",
     accentKey: "recruitment",
-    seoTitle: "Skilled Labour Recruitment — Reliable Workforce Solutions | HachTech",
+    seoTitle: "Skilled Labour Recruitment — Reliable Workforce Solutions | HackTech",
     seoDescription:
-      "Hire dependable skilled labour, technicians, and site-ready manpower through HachTech Skilled Labour Recruitment.",
+      "Hire dependable skilled labour, technicians, and site-ready manpower through HackTech Skilled Labour Recruitment.",
     ctaLabel: "Explore Recruitment",
     features: [
       {

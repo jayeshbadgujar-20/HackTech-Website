@@ -20,7 +20,7 @@ export function TechEcosystemStrip() {
   return (
     <div className="space-y-6">
       <p className="text-center text-[11px] uppercase tracking-[0.22em] text-fg-muted font-medium">
-        Modern Engineering Stack Behind HachTech IT &amp; Software
+        Modern Engineering Stack Behind HackTech IT &amp; Software
       </p>
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
         {technologies.map((tech) => {

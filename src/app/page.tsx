@@ -53,7 +53,7 @@ const whyPillars = [
     eyebrow: "Modular Platform",
     title: "Built to Expand",
     description:
-      "Architected cleanly so new HachTech services and case studies can be added effortlessly as your agency grows.",
+      "Architected cleanly so new HackTech services and case studies can be added effortlessly as your agency grows.",
   },
 ];
 
@@ -151,7 +151,7 @@ export default function HomePage() {
             </h1>
 
             <p className="text-base sm:text-lg leading-relaxed text-fg-muted max-w-xl">
-              HachTech unites four specialist divisions —{" "}
+              HackTech unites four specialist divisions —{" "}
               <strong className="text-fg font-medium">IT &amp; Software</strong>,{" "}
               <strong className="text-fg font-medium">GoMap</strong> real estate
               advisory,{" "}
@@ -209,7 +209,7 @@ export default function HomePage() {
             <div className="relative rounded-3xl overflow-hidden border border-border/80 shadow-[var(--shadow-elevated)] bg-surface-muted aspect-[4/3] sm:aspect-[16/11] lg:aspect-[5/4]">
               <img
                 src="/images/hero-agency.jpg"
-                alt="Minimalist HachTech architectural studio atrium"
+                alt="Minimalist HackTech architectural studio atrium"
                 fetchPriority="high"
                 decoding="async"
                 className="w-full h-full object-cover"
@@ -306,13 +306,13 @@ export default function HomePage() {
       </div>
 
       {/* ================================================================
-          WHY HACHTECH — ASYMMETRIC BENTO GRID
+          WHY HACKTECH — ASYMMETRIC BENTO GRID
           ================================================================ */}
       <section className="py-12 sm:py-16">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 space-y-14">
           <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="max-w-2xl space-y-3.5">
-              <p className="eyebrow-label">Why HachTech</p>
+              <p className="eyebrow-label">Why HackTech</p>
               <h2 className="font-serif text-4xl sm:text-5xl leading-tight kinetic-text">
                 Built on restraint, clarity, and enduring trust.
               </h2>
@@ -544,7 +544,7 @@ export default function HomePage() {
                 Contact Us.
               </h2>
               <p className="text-sm sm:text-base leading-relaxed text-fg-muted">
-                Reach out to learn more about HachTech IT engineering, GoMap
+                Reach out to learn more about HackTech IT engineering, GoMap
                 property advisory, or GoCars automotive advisory — our team will
                 respond promptly.
               </p>

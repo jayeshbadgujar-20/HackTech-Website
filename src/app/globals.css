@@ -4,7 +4,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* ============================================================================
-   HACHTECH DESIGN TOKENS — TEAL BLUEPRINT
+   HACKTECH DESIGN TOKENS — TEAL BLUEPRINT
    background: #071C21 | surface: #0F2E35 | surface-low: #0B252B | high: #163C45
    text: #E6F4F5 | muted: #9DC3C9 | primary: #5CD6E0 | secondary: #F2B84B
    outline: #2B5761 | outline-variant: #1A3E47

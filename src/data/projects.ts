@@ -33,7 +33,7 @@ export const projects: ProjectItem[] = [
     year: "2026",
     isSample: false,
     shortDescription:
-      "In-house Android app where users post properties and directly chat or call interested property owners — designed and engineered by HachTech IT & Software.",
+      "In-house Android app where users post properties and directly chat or call interested property owners — designed and engineered by HackTech IT & Software.",
     deliverables: ["Android App", "Property Posting", "In-App Chat", "Direct Call"],
     image:
       "https://landmanagement.b-cdn.net/gomap-messenger-screenshots/WhatsApp%20Image%202026-10-22%20at%209.54.21%20PM.jpeg",
@@ -56,7 +56,7 @@ export const projects: ProjectItem[] = [
     year: "2026",
     isSample: false,
     shortDescription:
-      "Official promotional business website for GoMap showcasing real estate services, digital reach, and direct enquiry capture — built by HachTech IT & Software.",
+      "Official promotional business website for GoMap showcasing real estate services, digital reach, and direct enquiry capture — built by HackTech IT & Software.",
     deliverables: ["Promotional Website", "Responsive UI", "SEO Setup", "Enquiry Flow"],
     image:
       "https://landmanagement.b-cdn.net/gomap.in/Screenshot%202026-12-31%20152252.png",

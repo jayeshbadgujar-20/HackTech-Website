@@ -234,7 +234,7 @@ export default async function ServiceDynamicPage({
                 Explore Further
               </p>
               <h2 className="font-serif text-4xl text-fg">
-                Other HachTech Services
+                Other HackTech Services
               </h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">

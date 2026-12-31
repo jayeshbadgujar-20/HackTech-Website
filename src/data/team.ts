@@ -21,7 +21,7 @@ export const teamMembers: TeamMember[] = [
     isPlaceholder: true,
     name: "[Founder / Managing Director]",
     role: "Founder & Principal",
-    division: "HachTech Leadership",
+    division: "HackTech Leadership",
     bio: "[Replace with a concise 2-line bio highlighting leadership vision across technology, property, and automotive divisions.]",
     initials: "HT",
   },
