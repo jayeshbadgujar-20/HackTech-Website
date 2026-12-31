@@ -1,0 +1,766 @@
+@import "tailwindcss";
+
+/* Locked to Teal Blueprint theme */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================================
+   HACHTECH DESIGN TOKENS — TEAL BLUEPRINT
+   background: #071C21 | surface: #0F2E35 | surface-low: #0B252B | high: #163C45
+   text: #E6F4F5 | muted: #9DC3C9 | primary: #5CD6E0 | secondary: #F2B84B
+   outline: #2B5761 | outline-variant: #1A3E47
+   ============================================================================ */
+:root,
+.dark {
+  --font-playfair: "Playfair Display", Georgia, serif;
+  --font-jakarta: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --bg: #05161b;
+  --surface: #082027;
+  --surface-muted: #0e2d35;
+  --text: #e6f4f5;
+  --text-muted: #a2cad0;
+  --accent: #5cd6e0;
+  --accent-hover: #82e3eb;
+  --on-accent: #05161b;
+  --secondary: #f2b84b;
+  --border: #1f4a55;
+  --border-subtle: #13313a;
+
+  /* Glassmorphism variables (Matched Deep Teal Blueprint) */
+  --glass-bg: rgba(5, 22, 27, 0.88);
+  --glass-surface: rgba(8, 32, 39, 0.72);
+  --glass-surface-strong: rgba(8, 32, 39, 0.9);
+  --glass-border: rgba(31, 74, 85, 0.78);
+  --glass-border-outer: rgba(19, 49, 58, 0.92);
+  --glass-highlight:
+    inset 0 1px 0 rgba(92, 214, 224, 0.14),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35);
+  --glass-sheen: linear-gradient(
+    118deg,
+    transparent 18%,
+    rgba(92, 214, 224, 0.14) 48%,
+    rgba(230, 244, 245, 0.06) 56%,
+    transparent 82%
+  );
+  --spotlight-color: rgba(92, 214, 224, 0.1);
+  --shadow-soft: 0 18px 44px -20px rgba(0, 0, 0, 0.65);
+  --shadow-elevated: 0 26px 60px -20px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(43, 87, 97, 0.55);
+
+  /* Weighted, realistic physical easing — slow gradual lift and silky settle */
+  --ease-spring: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-fluid: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  --accent-it: #5cd6e0;
+  --accent-gomap: #4ade80;
+  --accent-gocars: #f2b84b;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-fg: var(--text);
+  --color-fg-muted: var(--text-muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-on-accent: var(--on-accent);
+  --color-secondary: var(--secondary);
+  --color-border: var(--border);
+  --color-it: var(--accent-it);
+  --color-gomap: var(--accent-gomap);
+  --color-gocars: var(--accent-gocars);
+  --font-serif: var(--font-playfair), "Playfair Display", Georgia, serif;
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+body {
+  overflow-x: clip;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-serif);
+  letter-spacing: -0.02em;
+}
+
+/* ============================================================================
+   ANIMATED AURORA BACKGROUND CANVAS (Teal Blueprint Glow)
+   ============================================================================ */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes floatDelayed {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+@keyframes kineticShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.72;
+  }
+  70% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.eyebrow-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.eyebrow-label::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background-color: var(--accent);
+  opacity: 0.8;
+}
+
+.glass-ambient-canvas {
+  background: var(--bg);
+}
+
+.glass-orb {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+}
+
+.glass-orb-gold {
+  width: 64vw;
+  height: 64vw;
+  max-width: 960px;
+  max-height: 960px;
+  top: -22%;
+  right: -14%;
+  background: radial-gradient(circle, rgba(92, 214, 224, 0.14) 0%, rgba(18, 64, 74, 0.08) 44%, transparent 70%);
+}
+
+.glass-orb-it {
+  width: 58vw;
+  height: 58vw;
+  max-width: 880px;
+  max-height: 880px;
+  top: 20%;
+  left: -18%;
+  background: radial-gradient(circle, rgba(92, 214, 224, 0.1) 0%, rgba(15, 46, 53, 0.08) 45%, transparent 70%);
+}
+
+.glass-orb-gomap {
+  width: 52vw;
+  height: 52vw;
+  max-width: 780px;
+  max-height: 780px;
+  bottom: 4%;
+  right: -16%;
+  background: radial-gradient(circle, rgba(74, 222, 128, 0.08) 0%, transparent 68%);
+}
+
+.glass-orb-gocars {
+  width: 48vw;
+  height: 48vw;
+  max-width: 720px;
+  max-height: 720px;
+  bottom: -16%;
+  left: 14%;
+  background: radial-gradient(circle, rgba(242, 184, 75, 0.07) 0%, rgba(18, 64, 74, 0.06) 45%, transparent 70%);
+}
+
+/* Subtle blueprint grid texture */
+.aurora-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(92, 214, 224, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(92, 214, 224, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, black 25%, transparent 82%);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.animate-float {
+  animation: floatSlow 6.5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatDelayed 7.5s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Calm, understated studio typography — no harsh neon shimmer */
+.kinetic-text {
+  color: #e6f4f5;
+}
+
+.kinetic-text-hero {
+  color: #e6f4f5;
+}
+
+.page-transition {
+  animation: pageEnter 0.55s var(--ease-fluid) both;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--on-accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ============================================================================
+   GLASS SURFACES & SUBTLE SLOW HOVER CHOREOGRAPHY
+   ============================================================================ */
+.glass-nav {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(14px) saturate(145%);
+  -webkit-backdrop-filter: blur(14px) saturate(145%);
+  border-bottom: 1px solid var(--glass-border-outer);
+  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.45), var(--glass-highlight);
+}
+
+.glass-panel {
+  background-color: var(--glass-surface-strong);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-elevated), var(--glass-highlight);
+}
+
+.glass-section {
+  background-color: var(--glass-surface);
+  border-color: var(--glass-border-outer);
+}
+
+.glass-pill {
+  background-color: var(--glass-surface-strong);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-highlight);
+  transition:
+    transform 0.45s var(--ease-fluid),
+    border-color 0.4s var(--ease-fluid),
+    box-shadow 0.45s var(--ease-fluid),
+    background-color 0.4s var(--ease-fluid),
+    color 0.35s var(--ease-fluid);
+}
+
+.glass-pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  box-shadow: 0 14px 32px -12px rgba(92, 214, 224, 0.25), var(--glass-highlight);
+}
+
+.luxury-card {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--glass-surface);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-soft), var(--glass-highlight);
+  transition:
+    transform 1.85s var(--ease-fluid),
+    border-color 1.6s var(--ease-fluid),
+    box-shadow 1.85s var(--ease-fluid),
+    background-color 1.6s var(--ease-fluid);
+}
+
+.luxury-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: var(--glass-sheen);
+  transform: translateX(-122%) skewX(-18deg);
+  transition: transform 2.4s var(--ease-fluid);
+  pointer-events: none;
+}
+
+.luxury-card::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 2px;
+  z-index: 3;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--card-accent, var(--accent)),
+    transparent
+  );
+  opacity: 0;
+  transform: scaleX(0.2);
+  transition: opacity 1.5s var(--ease-fluid), transform 1.85s var(--ease-fluid);
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .luxury-card:hover {
+    transform: translateY(-4px);
+    background-color: var(--glass-surface-strong);
+    border-color: color-mix(in srgb, var(--card-accent, var(--accent)) 28%, var(--glass-border));
+    box-shadow:
+      0 24px 56px -22px color-mix(in srgb, var(--card-accent, var(--accent)) 14%, rgba(0, 0, 0, 0.36)),
+      0 0 0 1px color-mix(in srgb, var(--card-accent, var(--accent)) 12%, transparent),
+      var(--glass-highlight);
+  }
+
+  .luxury-card:hover::before {
+    transform: translateX(138%) skewX(-18deg);
+  }
+
+  .luxury-card:hover::after {
+    opacity: 0.55;
+    transform: scaleX(1);
+  }
+}
+
+.luxury-card:active {
+  transform: translateY(-2px);
+}
+
+.tilt-card-inner {
+  transform: none;
+}
+
+.card-spotlight {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1.15s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.tilt-wrapper:hover .card-spotlight {
+  opacity: 1;
+}
+
+/* Traveling luminous beam along section dividers */
+@keyframes dividerPulse {
+  0% {
+    background-position: -120% 0;
+  }
+  100% {
+    background-position: 220% 0;
+  }
+}
+
+/* Slow ambient diagonal light sweep */
+@keyframes lightSweep {
+  0% {
+    transform: translate3d(-40%, -20%, 0) rotate(22deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.25;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(140%, 20%, 0) rotate(22deg);
+    opacity: 0;
+  }
+}
+
+/* 3D Blueprint Cube & Orbital Ring Keyframes */
+@keyframes cubeRotate3D {
+  0% {
+    transform: rotateX(-22deg) rotateY(0deg);
+  }
+  100% {
+    transform: rotateX(-22deg) rotateY(360deg);
+  }
+}
+
+@keyframes orbitSpinA {
+  0% {
+    transform: rotateX(68deg) rotateY(16deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(68deg) rotateY(16deg) rotateZ(360deg);
+  }
+}
+
+@keyframes orbitSpinB {
+  0% {
+    transform: rotateX(74deg) rotateY(-28deg) rotateZ(360deg);
+  }
+  100% {
+    transform: rotateX(74deg) rotateY(-28deg) rotateZ(0deg);
+  }
+}
+
+.blueprint-light-beam {
+  display: none;
+}
+
+.blueprint-orbit-a {
+  transform-style: preserve-3d;
+  animation: orbitSpinA 18s linear infinite;
+}
+
+.blueprint-orbit-b {
+  transform-style: preserve-3d;
+  animation: orbitSpinB 14s linear infinite;
+}
+
+.blueprint-cube-scene {
+  width: 78px;
+  height: 78px;
+  perspective: 520px;
+}
+
+.blueprint-cube {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: cubeRotate3D 22s linear infinite;
+}
+
+.blueprint-face {
+  position: absolute;
+  width: 78px;
+  height: 78px;
+  border: 1px solid rgba(92, 214, 224, 0.5);
+  background: linear-gradient(
+    135deg,
+    rgba(92, 214, 224, 0.08) 0%,
+    rgba(15, 46, 53, 0.14) 100%
+  );
+  box-shadow: inset 0 0 18px rgba(92, 214, 224, 0.14);
+}
+
+.blueprint-front  { transform: translateZ(39px); }
+.blueprint-back   { transform: rotateY(180deg) translateZ(39px); }
+.blueprint-right  { transform: rotateY(90deg) translateZ(39px); }
+.blueprint-left   { transform: rotateY(-90deg) translateZ(39px); }
+.blueprint-top    { transform: rotateX(90deg) translateZ(39px); }
+.blueprint-bottom { transform: rotateX(-90deg) translateZ(39px); }
+
+/* Smooth reflective light-sweep for primary CTA buttons */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.34) 50%,
+    transparent 80%
+  );
+  transform: translateX(-125%) skewX(-20deg);
+  transition: transform 0.95s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  pointer-events: none;
+}
+
+.btn-shine:hover::after {
+  transform: translateX(135%) skewX(-20deg);
+}
+
+/* Soft breathing glow utility for 3D core & accent nodes */
+@keyframes softBreathe {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.animate-breathe {
+  animation: softBreathe 5.5s ease-in-out infinite;
+}
+
+/* Unique Header Nav Link Hover — slow center-expanding luminous bar + soft glass halo */
+.nav-link-fx {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  border-radius: 9999px;
+  transition: color 2.4s var(--ease-fluid), background-color 2.6s var(--ease-fluid);
+}
+
+.nav-link-fx::before {
+  content: "";
+  position: absolute;
+  inset: 5px 0;
+  border-radius: 9999px;
+  background: radial-gradient(circle at center, rgba(92, 214, 224, 0.14) 0%, transparent 72%);
+  opacity: 0;
+  transform: scale(0.86);
+  transition: opacity 2.6s var(--ease-fluid), transform 2.8s var(--ease-fluid);
+  pointer-events: none;
+}
+
+.nav-link-fx::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 7px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #5cd6e0, #f2b84b, transparent);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 3s var(--ease-fluid);
+  pointer-events: none;
+}
+
+.nav-link-fx:hover::before,
+.nav-link-fx[data-active="true"]::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.nav-link-fx:hover::after,
+.nav-link-fx[data-active="true"]::after {
+  transform: scaleX(1);
+}
+
+/* Footer Link Hover — matches Navbar's center-expanding luminous bar & soft halo */
+.footer-link-fx {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 0.5rem;
+  margin-left: -0.5rem;
+  border-radius: 9999px;
+  transition: color 2.4s var(--ease-fluid), background-color 2.6s var(--ease-fluid);
+}
+
+.footer-link-fx::before {
+  content: "";
+  position: absolute;
+  inset: 2px 0;
+  border-radius: 9999px;
+  background: radial-gradient(circle at center, rgba(92, 214, 224, 0.14) 0%, transparent 72%);
+  opacity: 0;
+  transform: scale(0.86);
+  transition: opacity 2.6s var(--ease-fluid), transform 2.8s var(--ease-fluid);
+  pointer-events: none;
+}
+
+.footer-link-fx::after {
+  content: "";
+  position: absolute;
+  left: 0.5rem;
+  right: 0.5rem;
+  bottom: 2px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #5cd6e0, #f2b84b, transparent);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 3s var(--ease-fluid);
+  pointer-events: none;
+}
+
+.footer-link-fx:hover {
+  color: #5cd6e0;
+}
+
+.footer-link-fx:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.footer-link-fx:hover::after {
+  transform: scaleX(1);
+}
+
+/* Unique Footer Social Icon Halo Bloom — ultra-slow calm weighted ring */
+.social-halo {
+  position: relative;
+  overflow: visible;
+}
+
+.social-halo::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 9999px;
+  border: 1px solid currentColor;
+  opacity: 0;
+  transform: scale(0.88);
+  transition: opacity 5.5s var(--ease-fluid), transform 6s var(--ease-fluid);
+  pointer-events: none;
+}
+
+.social-halo:hover::after {
+  opacity: 0.45;
+  transform: scale(1.06);
+}
+
+/* Architectural hairline rule — calm & understated */
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(92, 214, 224, 0.28) 50%,
+    transparent 100%
+  );
+}
+
+.ht-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.7rem 0.95rem;
+  border-radius: 0.5rem;
+  background-color: #061a20;
+  color: var(--text);
+  border: 1px solid var(--border);
+  box-shadow: var(--glass-highlight);
+  font-size: 0.9375rem;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.ht-input:hover {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+}
+
+.ht-input:focus {
+  outline: none;
+  background-color: #082027;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent), var(--glass-highlight);
+}
+
+.ht-input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.75;
+}
+
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .luxury-card:hover,
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  .kinetic-text,
+  .kinetic-text-hero {
+    background: none;
+    color: inherit;
+    -webkit-text-fill-color: currentColor;
+  }
+}
